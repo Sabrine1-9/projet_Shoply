@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard | Shoply</title>
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body onload="showSection('list')">
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <div class="header-left">
+    <a href="index.html" class="back-link">← Retour au site</a>
+  </div>
+  <nav class="header-right">
+    <ul class="nav-tabs">
+      <li onclick="showSection('add')">Ajouter produit</li>
+      <li onclick="showSection('modify')">Modifier produit</li>
+      <li onclick="showSection('delete')">Supprimer produit</li>
+      <li onclick="showSection('list')">Liste produits</li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ===== MAIN ===== -->
+<main>
+  <!-- Ajouter Produit -->
+  <section id="section-add" class="section-form">
+    <h2>Ajouter Produit</h2>
+    <input id="add-name" placeholder="Nom">
+    <input id="add-price" placeholder="Prix">
+    <input id="add-description" placeholder="Description">
+    <input id="add-image" placeholder="URL Image">
+    <input id="add-category" placeholder="Catégorie">
+    <button onclick="addProduct()">Ajouter</button>
+  </section>
+
+  <!-- Modifier Produit -->
+  <section id="section-modify" class="section-form">
+    <h2>Modifier Produit</h2>
+    <input id="modify-id" placeholder="ID du produit">
+    <input id="modify-name" placeholder="Nom">
+    <input id="modify-price" placeholder="Prix">
+    <input id="modify-description" placeholder="Description">
+    <input id="modify-image" placeholder="URL Image">
+    <input id="modify-category" placeholder="Catégorie">
+    <button onclick="modifyProduct()">Modifier</button>
+  </section>
+
+  <!-- Supprimer Produit -->
+  <section id="section-delete" class="section-form">
+    <h2>Supprimer Produit</h2>
+    <input id="delete-id" placeholder="ID du produit">
+    <button onclick="deleteProduct()">Supprimer</button>
+  </section>
+
+  <!-- Liste Produits -->
+  <section id="section-list">
+    <h2>Produits Disponibles</h2>
+    <div id="products" class="products-grid"></div>
+  </section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <p>© 2026 Shoply. Tous droits réservés.</p>
+</footer>
+
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Paiement</title>
+  <link rel="stylesheet" href="../css/checkout.css">
+</head>
+<body>
+
+<h2>Finaliser la commande 💳</h2>
+
+<div class="checkout-container">
+
+  <!-- FORMULAIRE CLIENT -->
+  <form id="checkoutForm">
+
+    <h3>Informations client</h3>
+
+    <input type="text" id="name" placeholder="Nom complet" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="text" id="ville" placeholder="Ville" required>
+    <input type="text" id="address" placeholder="Adresse" required>
+    <input type="tel" id="phone" placeholder="Téléphone" required>
+
+    <h3>Méthode de paiement</h3>
+
+    <label>
+       Paiement à la livraison
+      <input type="radio" name="payment" value="cash" checked>
+    </label>
+
+    <!-- Bouton flottant -->
+    <button type="submit" class="floating-btn">Confirmer la commande ✅</button>
+
+  </form>
+  <!-- POPUP REÇU -->
+<div id="receiptPopup" class="popup" style="display:none;">
+  <p>Que voulez-vous faire avec le reçu ?</p>
+  <button id="ignoreReceipt">Ignorer reçu</button>
+  <button id="viewReceipt">Voir reçu</button>
+  <button id="closePopup" class="close-btn">&times;</button>
+</div>
+
+  <!-- RÉCAP PANIER -->
+  <div class="order-summary">
+    <h3>Votre panier</h3>
+    <div id="summaryItems"></div>
+    <h4 id="totalPrice"></h4>
+  </div>
+
+</div>
+
+
+<!-- SECTION COMMENTAIRES (optionnelle) -->
+<div id="reviewSection" style="display:none; margin:40px;">
+  <h3>Laissez un commentaire (optionnel)</h3>
+  <div id="reviewContainer"></div>
+</div>
+
+<script src="../controller/checkout.js"></script>
+<script type="module" src="../controller/main.js"></script>
+</body>
+</html>

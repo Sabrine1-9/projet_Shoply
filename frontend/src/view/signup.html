@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoply - Créer un compte</title>
+    
+    <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../css/login.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        
+</head>
+<body>
+ <!-- ===== HEADER ===== -->
+<header class="header">
+  <div class="header-left">
+    <i id="menu-btn" class="fa-solid fa-bars menu-icon"></i>
+    <span class="logo">Shoply</span>
+  </div>
+
+  <div class="header-right">
+    <i class="fa-solid fa-magnifying-glass icon" id="search"></i>
+    <i class="fa-regular fa-heart icon" id="favorites"></i>
+
+    <div class="cart-icon icon" id="cart">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <span id="cart-count" class="cart-count">0</span>
+    </div>
+
+    <i class="fa-solid fa-user icon" id="account"></i>
+  </div>
+</header>
+
+    <!-- ===== FORMULAIRE DE CREATION DE COMPTE ===== -->
+    <main class="login-container">
+        <form class="login-form">
+            <h2 class="login-title">CREEZ VOTRE COMPTE</h2>
+            <!--Nom-->
+            <input id="name" type="text" placeholder="Nom" required>
+             <small id="nom-message" class="input-message"></small>
+
+            <!-- Email -->
+            <input id="email" type="email" placeholder="E-mail" required>
+             <small id="email-message" class="input-message"></small>
+            <!-- Mot de passe avec œil -->
+            <div class="password-box">
+                <input id="password" type="password" placeholder="Mot de passe" required>
+                <span id="togglePassword" class="eye">👁</span>
+            </div>
+                 <small id="password-message" class="input-message"></small>
+
+              <!-- Téléphone -->
+            <div class="phone-container">
+               <input id="phone" type="tel" placeholder="Numero de telephone" required>
+            <small id="phone-message" class="input-message"></small>
+            </div>
+            
+
+            <!-- Bouton créer un compte -->
+            <button type="button" id="signup-btn" class="btn-primary">CREER UN COMPTE</button>
+
+            <!-- Message d'erreur / succès -->
+            <p id="signup-message"></p>
+
+            <!-- Lien vers la page login -->
+            <p class="login-link">Vous avez déjà un compte? <a href="login.html">Connectez-vous</a></p>
+        </form>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p>© 2026 Shoply | Tous droits réservés</p>
+    </footer>
+
+    <!-- ===== SCRIPT JS ===== --> 
+   
+<!-- JS formulaire -->
+<script type="module" src="../controller/signup.js"></script>
+<script  type="module" src="../controller/main.js"></script>
+         </body>
+          </html>

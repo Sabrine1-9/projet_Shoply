@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Produit | Shoply</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+ <!-- ===== HEADER ===== -->
+<header class="header">
+  <div class="header-left">
+    <i id="menu-btn" class="fa-solid fa-bars menu-icon"></i>
+    <span class="logo">Shoply</span>
+  </div>
+
+  <div class="header-right">
+    <i class="fa-solid fa-magnifying-glass icon" id="search"></i>
+    <i class="fa-regular fa-heart icon" id="favorites"></i>
+
+    <div class="cart-icon icon" id="cart">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <span id="cart-count" class="cart-count">0</span>
+    </div>
+
+    <i class="fa-solid fa-user icon" id="account"></i>
+  </div>
+</header>
+ <!-- ===== SIDEBAR ===== -->
+  <nav id="sidebar" class="sidebar">
+    <ul>
+      <li>Robe</li>
+      <li>Manteau</li>
+      <li>Accessoires</li>
+      <li>Tous</li>
+      
+    </ul>
+  </nav>
+
+<main class="product-page">
+
+  <div class="gallery">
+    <div class="thumbnails" id="thumbnails"></div>
+    <img id="mainImage" class="main-image">
+  </div>
+
+  <div class="product-info">
+    <h1 id="productName"></h1>
+    <p id="productDesc"></p>
+    <h2 id="productPrice"></h2>
+
+    <div class="sizes">
+      <button>S</button>
+      <button>M</button>
+      <button>L</button>
+    </div>
+
+    <div class="product-actions">
+  <button class="add-cart-btn">AJOUTER</button>
+  <button class="fav-btn">♡</button>
+</div>
+<div class="product-description">
+  <h3>DESCRIPTION</h3>
+  <p id="productLongDesc"></p>
+  <div id="reviews-section" class="reviews-section">
+  <h3>Avis des clients</h3>
+  <div id="reviewsList"></div>
+</div>
+</div>
+  
+</main>
+
+<footer class="footer">
+  © 2026 SHOPLY
+</footer>
+
+<script type="module" src="../controller/product.js"></script>
+<script type="module" src="../controller/main.js"></script>
+</body>
+</html>

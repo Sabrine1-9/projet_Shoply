@@ -1,0 +1,175 @@
+.checkout-container {
+  display: flex;
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+form {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.order-summary {
+  width: 320px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+
+/* POPUP REÇU */
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 25px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  z-index: 2000;
+  text-align: center;
+}
+
+.popup button {
+  margin: 10px 8px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+#ignoreReceipt {
+  background-color: #dc3545;
+  color: white;
+}
+
+#ignoreReceipt:hover {
+  background-color: #c82333;
+}
+
+#viewReceipt {
+  background-color: #007bff;
+  color: white;
+}
+
+#viewReceipt:hover {
+  background-color: #0056b3;
+}
+
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 20px;
+  background: none;
+  color: #333;
+}
+
+
+/* MODAL COMMANDE CONFIRMEE */
+.order-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5); /* overlay sombre */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  animation: fadeIn 0.3s ease;
+}
+
+.order-modal-content {
+  background-color: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  animation: popIn 0.3s ease;
+}
+
+.order-modal h2 {
+  margin-bottom: 15px;
+  color: #28a745;
+}
+
+.order-modal p {
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+.order-modal-buttons button {
+  margin: 8px;
+  padding: 10px 22px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+#viewReceiptBtn {
+  background-color: #007bff;
+  color: white;
+}
+
+#viewReceiptBtn:hover {
+  background-color: #0056b3;
+}
+
+#ignoreBtn {
+  background-color: #dc3545;
+  color: white;
+}
+
+#ignoreBtn:hover {
+  background-color: #c82333;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes popIn {
+  from {transform: scale(0.7);}
+  to {transform: scale(1);}
+}

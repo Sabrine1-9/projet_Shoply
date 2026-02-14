@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Connexion | Shoply</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/login.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <div class="header-left">
+    <i id="menu-btn" class="fa-solid fa-bars menu-icon"></i>
+    <span class="logo">Shoply</span>
+  </div>
+
+  <div class="header-right">
+    <i class="fa-solid fa-magnifying-glass icon" id="search"></i>
+    <i class="fa-regular fa-heart icon" id="favorites"></i>
+
+    <div class="cart-icon icon" id="cart">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <span id="cart-count" class="cart-count">0</span>
+    </div>
+
+    <i class="fa-solid fa-user icon" id="account"></i>
+  </div>
+</header>
+
+
+<!-- ===== LOGIN ===== -->
+<main class="login-container">
+  <div class="login-box">
+    <h1 class="login-title">Connexion</h1>
+      <p id="login-message" class="login-message"></p>
+
+  <form class="login-form">
+    <input id="E-mail" type="email" placeholder="E-mail" required>
+    <div class="password-box">
+    <input id="Motdepasse" type="password" placeholder="Mot de passe" required>
+    <span id="togglePassword" class="eye">👁</span>
+    </div>
+     
+
+    <button  type="button" id="connexion" class="btn-primary">CONNEXION</button>
+    <button  type="button" id="crrercompte" class="btn-secondary">CRÉER UN COMPTE</button>
+
+    <p class="forgot">Vous avez oublié votre mot de passe ?</p>
+  </form>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <p>© 2026 SHOPLY — Tous droits réservés</p>
+</footer>
+
+<script type="module" src="../controller/login.js"></script>
+<script type="module"  src="../controller/main.js"></script>
+</body>
+</html>

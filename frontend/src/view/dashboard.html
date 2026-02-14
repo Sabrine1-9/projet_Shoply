@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoply - Mon compte</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-left">
+      <i id="menu-btn" class="fa-solid fa-bars menu-icon"></i>
+      <span class="logo">Shoply</span>
+    </div>
+
+    <div class="header-right">
+      <i class="fa-solid fa-magnifying-glass icon" id="search"></i>
+      <input type="text" id="search-bar" placeholder="Rechercher un produit..." style="display:none;">
+      <i class="fa-regular fa-heart icon" id="favorites"></i>
+
+      <div class="cart-icon icon" id="cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span id="cart-count" class="cart-count">0</span>
+      </div>
+
+      <i class="fa-solid fa-user icon" id="account"></i>
+      <span id="username"></span>
+    </div>
+  </header>
+  <!-- ===== SIDEBAR ===== -->
+  <nav id="sidebar" class="sidebar">
+    <ul>
+      <li>Robe</li>
+      <li>Manteau</li>
+      <li>Accessoires</li>
+      <li>Tous</li>
+      
+    </ul>
+  </nav>
+
+  <!-- ===== DASHBOARD ===== -->
+  <div class="products-section" style="display:flex; gap:20px; padding:20px;">
+
+    <!-- Menu gauche -->
+    <div class="dashboard-menu" style="flex:0 0 220px; display:flex; flex-direction:column; gap:10px;">
+      <button class="size-btn active" id="menu-profile">Profil</button>
+      <button class="size-btn" id="menu-orders">Commandes</button>
+      <button class="size-btn" id="menu-favorites">Favoris</button>
+      <button class="size-btn" id="menu-comments">Commentaires</button>
+      <button class="size-btn" id="menu-logout">Déconnexion</button>
+    </div>
+  
+    <!-- Contenu droit -->
+    <div class="dashboard-content" style="flex:1; display:flex; flex-direction:column; gap:20px;">
+      <!-- Profil -->
+      <div id="panel-profile" class="panel show">
+        <h2>Mon profil</h2>
+        <div class="field">
+          <label>Nom :</label>
+          <span id="profile-name"></span>
+        </div>
+        <div class="field">
+          <label>Email :</label>
+          <span id="profile-email"></span>
+        </div>
+        <div class="field">
+          <label>Téléphone :</label>
+          <span id="profile-phone"></span>
+        </div>
+      </div>
+      
+      <!-- Panneau Commentaires -->
+<div id="panel-comments" class="panel">
+  <h2>Commentaires utilisateurs</h2>
+  <p>Chargement des commentaires...</p>
+</div>
+
+
+      <!-- Commandes -->
+      <div id="panel-orders" class="panel">
+        <h2>Mes commandes</h2>
+        <p>Aucune commande passée pour le moment.</p>
+      </div>
+
+      <!-- Favoris -->
+      <div id="panel-favorites" class="panel">
+        <h2>Favoris</h2>
+        <p>Vos produits favoris apparaîtront ici.</p>
+      </div>
+
+      <!-- Déconnexion -->
+      <div id="logout-section" class="panel">
+        <button class="add-to-cart-btn" id="logout-btn" style="width:auto;">Déconnexion</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    © 2026 SHOPLY | Tous droits réservés
+  </footer>
+
+  <script type="module" src="../controller/dashboard.js"></script>
+  <script type="module" src="../controller/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+login.css                                                                                                                                                                                              /* ===== LOGIN PAGE ===== */
+.iti {
+  width: 100%; /* pour que le wrapper prenne toute la largeur */
+}
+
+.iti__country-list {
+  position: absolute; /* doit rester relatif au .iti */
+  top: 100%;
+  left: 0;
+  width: 100%;
+  max-height: 200px; /* scroll si trop long */
+  overflow-y: auto;
+  z-index: 9999; /* seulement au-dessus du formulaire */
+}
+/* Pour le conteneur flex, ne pas cacher le menu */
+.login-container {
+    min-height: calc(100vh - 140px);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* au lieu de center pour éviter que dropdown soit coupé */
+    padding-top: 50px;       /* pour compenser le centrage vertical */
+}
+.login-box {
+    width: 380px;
+    text-align: center;
+    position: relative; /* important pour que le dropdown soit au bon endroit */
+    z-index: 10;        /* pour que le dropdown apparaisse au-dessus */
+}
+
+
+
+.login-title {
+  font-size: 26px;
+  font-weight: 700; /* GRAS */
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  
+}
+
+.login-form input {
+  padding: 14px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+}
+
+.login-form input:focus {
+  border-color: black;
+}
+
+.btn-primary {
+  padding: 14px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.btn-secondary {
+  padding: 14px;
+  background: white;
+  color: black;
+  border: 1px solid black;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  opacity: 0.85;
+}
+
+.forgot {
+  margin-top: 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+.password-box {
+  position: relative;
+  width: 100%;
+}
+
+.password-box input {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  font-size: 14px;
+}
+
+.eye {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+}
+.login-title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.login-message {
+  text-align: center;
+  font-size: 14px;
+  color: #d10000;
+  margin-bottom: 16px;
+  min-height: 18px; /* garde l'espace même vide */
+}
+.input-message {
+    color: red;
+    font-size: 0.7rem;
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+}
+.phone-container {
+  position: relative; /* permet au dropdown de rester dans le bon contexte */
+  width: 100%;
+  
+}

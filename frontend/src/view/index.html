@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoply Femme</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" href="../../assets/favicon.png" type="image/png">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  
+<header class="header">
+  <div class="header-left">
+    <i id="menu-btn" class="fa-solid fa-bars menu-icon"></i>
+    <span class="logo">Shoply</span>
+  </div>
+
+  <div class="header-right">
+    <i class="fa-solid fa-magnifying-glass icon" id="search"></i>
+     <input type="text" id="search-bar" placeholder="Rechercher un produit..." style="display:none;">
+    <i class="fa-regular fa-heart icon" id="favorites"></i>
+
+    <div class="cart-icon icon" id="cart">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <span id="cart-count" class="cart-count">0</span>
+    </div>
+
+    <i class="fa-solid fa-user icon" id="account"></i>
+    <span id="username"></span>
+  </div>
+</header>
+
+
+  <!-- ===== SIDEBAR CATEGORIES ===== -->
+  <nav id="sidebar" class="sidebar">
+    <ul>
+      <li>Robe</li>
+      <li>Manteau</li>
+      <li>Accessoires</li>
+      <li>Tous</li>
+    </ul>
+  </nav>
+
+<!-- ===== HERO VIDEO ===== -->
+<section class="hero-video">
+  <video autoplay muted loop class="hero-video-bg">
+    <source src="../../assets/vid2.mp4.mp4" type="video/mp4">
+    
+  </video>
+  <div class="hero-content">
+    <h1>Bienvenue sur Shoply</h1>
+    <p>Découvrez nos collections exclusives pour femmes</p>
+   
+  </div>
+</section>
+
+
+  <!-- ===== SECTION PRODUITS FEMME ===== -->
+  <main class="products-section">
+    <div class="product"  data-category="manteau">
+      <img src="../../assets/manteau.jpg" alt="Manteau Femme">
+      <div class="product-name">Manteau</div>
+    </div>
+    <div class="product" data-category="robe">
+      <img src="../../assets/robenoir.jpg" alt="Robe Femme">
+      <div class="product-name">Robe</div>
+    </div>
+    <div class="product" data-category="chaussure">
+      <img src="../../assets/chaussure.jpg" alt="Chaussures Femme">
+      <div class="product-name">Chaussures</div>
+    </div>
+    <div class="product" data-category="accessoires">
+      <img src="../../assets/accessoires.jpg" alt="Accessoires Femme">
+      <div class="product-name">Accessoires</div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    © 2026 SHOPLY | Tous droits réservés
+  </footer>
+ 
+<script type="module" src="../controller/main.js"></script>
+</body>
+</html>
